@@ -55,7 +55,8 @@ I'm a **5th-semester (3rd-year) B.Sc. CSE student** at Northern University of Bu
 
 | Project | What it does |
 |---|---|
-| 🛡️ [**SensorGuard**](https://github.com/mursalin-decen/SensorGuard) | Android (Java) app that audits installed apps' permissions & embedded tracker SDKs and scores privacy risk with an explainable formula — 39-app scan, 20 tracker signatures, CSV export. *Core v1 built; UI improvements in progress.* |
+| 🛡️ [**SensorGuard**](https://github.com/mursalin-decen/SensorGuard) | Android (Java) app that audits installed apps' permissions & embedded tracker SDKs and scores privacy risk with an explainable formula — 39-app scan, 20 tracker signatures, CSV export. **v1.0 released** with signed APK. *Core Java logic written step by step by me; UI design adapted with AI assistance.* |
+| 🔌 [**3D Electronics Lab**](https://github.com/mursalin-decen/3d-electronics-lab) · [🌐 Live](https://3d-electronics-lab.vercel.app) | Realistic 3D electronics lab in the browser — 35 components (ESP32, Arduino, nRF24L01, sensors, motors) with printed pin numbers, breadboard wiring, step-by-step Auto Build projects, Arduino/ESP32 code editor with RUN simulation + Serial Monitor, live circuit diagram, and photo-to-circuit building. *Conceived, directed and tested by me; built with AI assistance.* |
 | 🎓 [**CampusSync**](https://github.com/mursalin-decen/campus-sync) | Campus management web app for students and faculty. |
 | 🧒 [**Child Finder / PeopleFinder BD**](https://github.com/mursalin-decen/child-finder) | Helping find missing children/people in Bangladesh. |
 | 🆘 [**SafePath Bangladesh**](https://github.com/mursalin-decen/SafePath-Bangladesh) | Python Flask web app for emergency safety and real-time location tracking. |
@@ -77,7 +78,7 @@ I'm a **5th-semester (3rd-year) B.Sc. CSE student** at Northern University of Bu
 ## 🌱 Currently Learning
 
 - 🛡️ **Web security & bug bounty practice** — in progress (PortSwigger Web Security Academy, Burp Suite; authorized testing only)
-- 📱 Polishing **SensorGuard**'s UI and performance
+- 🔌 Expanding my **3D Electronics Lab** — more components, modes and realistic detail
 - ☕ Deeper Java & software testing
 
 ---
